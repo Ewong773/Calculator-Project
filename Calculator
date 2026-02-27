@@ -1,0 +1,34 @@
+public class Calculator{
+  int a;
+  int b;
+  public Calculator(){
+  }
+
+  public int add(int a, int b){
+    return a + b; //Return value of int a plus int b
+  }
+
+  public int subtract(int a, int b){
+    return a - b; //Return value of int a subtracted from int b
+  }
+
+  public int multiply(int a, int b){
+    return a * b; //Return value of int a multiplied by int b
+  }
+
+  public int divide(int a, int b){
+    return a / b; //Return value of int a divided by int b
+  }
+
+  public int modulo(int a, int b){
+    return a % b; //Return value after division of int a and int b
+  }
+  public static void main(String[] args){
+    Calculator myCalculator = new Calculator();
+
+    System.out.println(myCalculator.add(5, 7)); //Prints: 12
+    System.out.println(myCalculator.subtract(45, 11)); //Prints 34
+    System.out.println(myCalculator.multiply(12, 12)); //Prints: 144
+    System.out.println(myCalculator.modulo(14, 140));
+  }
+}
